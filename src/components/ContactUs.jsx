@@ -11,7 +11,7 @@ export default function ContactUs() {
     message: ''
   });
 
-  const phoneNumber = '+91 74026440420'; // Replace with main phone number
+  const phoneNumber = '+91 7402640420'; // Replace with main phone number
   const officeNumber = '+91 8925715330'; // Replace with office number later
 
   const handleChange = (e) => {
