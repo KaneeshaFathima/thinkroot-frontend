@@ -1,0 +1,444 @@
+xport default function Hero() {
+  return (
+    <section className="bg-gold/35 text-white pt-8 pb-12 px-6 lg:px-12 min-h-[calc(100vh-5rem)] flex flex-col  items-center">
+      <div className="max-w-[92rem] mx-auto w-full text-center space-y-6">
+        {/* Main Headline */}
+        <h1 className="text-2xl sm:text-3xl lg:text-5xl font-sans font-extrabold text-navy tracking-tight leading-tight">
+          Inspiring Young Minds. Shaping Tomorrow's Leaders.
+        </h1>
+        <h2 className="text-lg sm:text-xl lg:text-3xl font-serif font-semibold text-[#8B6914]">
+          More Than Tuition. A Foundation for Life.
+        </h2>
+      </div>
+    </section>
+  );
+}
+export default function Hero() {
+  const programmes = [
+    {
+      title: "Best Academic Studio",
+      icon: "🎓",
+      points: ["Personalised Tutoring", "Exam Preparation", "Homework Guidance"],
+      borderColor: "border-[#0F1A2E]",
+      hoverBorder: "hover:border-[#C9AC5B]"
+    },
+    {
+      title: "Best Innovation Lab",
+      icon: "⚙️",
+      points: ["Coding & Robotics", "STEM Activities", "Creative Problem-Solving"],
+      borderColor: "border-[#3B7A77]",
+      hoverBorder: "hover:border-[#0F1A2E]"
+    },
+    {
+      title: "Best Leaders Circle",
+      icon: "📢",
+      points: ["Public Speaking", "Communication Skills", "Teamwork"],
+      borderColor: "border-[#5A4B7C]",
+      hoverBorder: "hover:border-[#C9AC5B]"
+    },
+    {
+      title: "Best Holiday Academy",
+      icon: "🗓️",
+      points: ["Holiday Camps", "Creative Projects", "Student Exhibitions"],
+      borderColor: "border-[#C9AC5B]",
+      hoverBorder: "hover:border-[#0F1A2E]"
+    }
+  ];
+
+  return (
+    <section className="bg-gold/35 text-white pt-8 pb-12 px-6 lg:px-12 min-h-[calc(100vh-5rem)] flex flex-col items-center">
+      <div className="max-w-[92rem] mx-auto w-full text-center space-y-6">
+        {/* Main Headline */}
+        <h1 className="text-2xl sm:text-3xl lg:text-5xl font-sans font-extrabold text-navy tracking-tight leading-tight">
+          Inspiring Young Minds. Shaping Tomorrow's Leaders.
+        </h1>
+        
+        <h2 className="text-lg sm:text-xl lg:text-3xl font-serif font-semibold text-[#8B6914]">
+          More Than Tuition. A Foundation for Life.
+        </h2>
+
+        {/* Description Paragraph */}
+        <p className="text-sm sm:text-base lg:text-lg text-[#4A5568] max-w-2xl mx-auto font-medium leading-relaxed">
+          ThinkRoot helps students discover their potential.
+        </p>
+
+        {/* Responsive 4 Cards Grid with Transitions */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-6">
+          {programmes.map((prog, index) => (
+            <div 
+              key={index} 
+              className={`bg-cream p-6 rounded-3xl border-2 ${prog.borderColor} ${prog.hoverBorder} shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-left flex flex-col justify-between group cursor-pointer`}
+            >
+              <div>
+                {/* Icon & Title */}
+                <div className="flex items-center space-x-3 mb-5">
+                  <div className="w-17 h-17 bg-[#EFE8D8] group-hover:bg-[#C9AC5B] group-hover:text-white rounded-2xl flex items-center justify-center text-2xl shadow-inner transition-colors duration-300">
+                    {prog.icon}
+                  </div>
+                  <h3 className="font-serif font-bold text-[#0F1A2E] text-lg leading-snug group-hover:text-[#8C7033] transition-colors duration-300">
+                    {prog.title}
+                  </h3>
+                </div>
+
+                {/* Bullet Points */}
+                <ul className="space-y-2 text-sm text-[#334155] font-medium">
+                  {prog.points.map((point, idx) => (
+                    <li key={idx} className="flex items-center space-x-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#C9AC5B]" />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
+        </div>
+        {/* Brand Philosophy Section */}
+        <div className="pt-8 space-y-3 max-w-3xl mx-auto text-center">
+          <span className="text-xl font-bold text-[#8B6914] tracking-widest uppercase block">
+            OUR BRAND PHILOSOPHY
+          </span>
+          <h3 className="text-2xl sm:text-3xl font-serif font-bold text-navy">
+            Strong Roots. Thoughtful Minds. Brighter Futures.
+          </h3>
+          <p className="text-xs sm:text-base text-[#4A5568] leading-relaxed">
+            ThinkRoot is an intentional academy dedicated to nurturing students through balanced cognitive development and creative learning. Our approach fosters holistic growth and empowers lifelong leadership.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  );
+}
+export default function Hero() {
+  const programmes = [
+    {
+      title: "Best Academic Studio",
+      icon: "🎓",
+      points: ["Personalised Tutoring", "Exam Preparation", "Homework Guidance"],
+      borderColor: "border-[#0F1A2E]",
+      hoverBorder: "hover:border-[#C9AC5B]",
+      hoverBg:"hover:bg-navy"
+     
+
+    },
+    {
+      title: "Best Innovation Lab",
+      icon: "⚙️",
+      points: ["Coding & Robotics", "STEM Activities", "Creative Problem-Solving"],
+      borderColor: "border-[#3B7A77]",
+      hoverBorder: "hover:border-[#0F1A2E]",
+      hoverBg:"hover:bg-navy"
+    },
+    {
+      title: "Best Leaders Circle",
+      icon: "📢",
+      points: ["Public Speaking", "Communication Skills", "Teamwork"],
+      borderColor: "border-[#5A4B7C]",
+      hoverBorder: "hover:border-[#C9AC5B]",
+      hoverBg:"hover:bg-navy"
+    },
+    {
+      title: "Best Holiday Academy",
+      icon: "🗓️",
+      points: ["Holiday Camps", "Creative Projects", "Student Exhibitions"],
+      borderColor: "border-[#C9AC5B]",
+      hoverBorder: "hover:border-[#0F1A2E]",
+      hoverBg:"hover:bg-navy"
+    }
+  ];
+
+  return (
+    <section className="bg-gold/35 text-white pt-8 pb-12 px-6 lg:px-12 min-h-[calc(100vh-5rem)] flex flex-col items-center">
+      <div className="max-w-[92rem] mx-auto w-full text-center space-y-6">
+        {/* Main Headline */}
+        <h1 className="text-2xl sm:text-3xl lg:text-5xl font-sans font-extrabold text-navy tracking-tight leading-tight">
+          Rooted in Learning. Rising to Lead.
+        </h1>
+        
+        <h2 className="text-lg sm:text-xl lg:text-3xl font-serif font-semibold text-[#8B6914]">
+          More Than Tuition. A Foundation for Life.
+        </h2>
+
+        {/* Description Paragraph */}
+        <p className="text-sm sm:text-base lg:text-lg text-[#4A5568] max-w-2xl mx-auto font-medium leading-relaxed">
+          ThinkRoot helps students discover their potential.
+        </p>
+
+       {/* Brand Philosophy Section */}
+        <div className="pt-8 space-y-3 max-w-3xl mx-auto text-center">
+          <span className="text-xl font-bold text-[#8B6914] tracking-widest uppercase block">
+            OUR BRAND PHILOSOPHY
+          </span>
+          <h3 className="text-2xl sm:text-3xl font-serif font-bold text-navy">
+            Strong Roots. Thoughtful Minds. Brighter Futures.
+          </h3>
+          <p className="text-xs sm:text-base text-[#4A5568] leading-relaxed">
+            ThinkRoot is an intentional academy dedicated to nurturing students through balanced cognitive development and creative learning. Our approach fosters holistic growth and empowers lifelong leadership.
+          </p>
+        </div>
+        {/* Vision & Mission Cards Section */}
+<div className="pt-8 w-full max-w-5xl mx-auto">
+  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 text-left">
+    
+    {/* Vision Card */}
+    <div className="bg-[#0F1A2E] text-white p-6 sm:p-8 rounded-3xl border-2 border-[#C9AC5B] shadow-md hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group">
+      <div className="space-y-3">
+        <div className="flex items-center space-x-3">
+          <div className="w-10 h-10 rounded-xl bg-[#1E2A4A] flex items-center justify-center text-xl shadow-inner group-hover:bg-[#C9AC5B] transition-colors duration-300">
+            👁️
+          </div>
+          <h4 className="text-lg sm:text-xl font-serif font-bold text-[#C9AC5B]">
+            Our Vision
+          </h4>
+        </div>
+        <p className="text-slate-200 text-sm sm:text-base leading-relaxed font-normal">
+          To be a transformative educational academy that empowers young minds with critical thinking, creative problem-solving, and strong ethical leadership for tomorrow's world.
+        </p>
+      </div>
+    </div>
+
+    {/* Mission Card */}
+    <div className="bg-cream text-[#0F1A2E] p-6 sm:p-8 rounded-3xl border-2 border-[#0F1A2E] hover:border-[#C9AC5B] shadow-md hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group">
+      <div className="space-y-3">
+        <div className="flex items-center space-x-3">
+          <div className="w-10 h-10 rounded-xl bg-[#EFE8D8] flex items-center justify-center text-xl shadow-inner group-hover:bg-[#0F1A2E] transition-colors duration-300">
+            🎯
+          </div>
+          <h4 className="text-lg sm:text-xl font-serif font-bold text-[#0F1A2E] group-hover:text-[#8C7033] transition-colors duration-300">
+            Our Mission
+          </h4>
+        </div>
+        <p className="text-[#334155] text-sm sm:text-base leading-relaxed font-normal">
+          To deliver personalized academic tutoring, hands-on STEM innovation, and confidence-building communication skills in an inspiring, student-centered environment.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      </div>
+    </section>
+  );
+}
+export default function Hero() {
+  const programmes = [
+    {
+      title: "Best Academic Studio",
+      icon: "🎓",
+      points: ["Personalised Tutoring", "Exam Preparation", "Homework Guidance"],
+      borderColor: "border-[#0F1A2E]",
+      hoverBorder: "hover:border-[#C9AC5B]",
+      hoverBg:"hover:bg-navy"
+     
+
+    },
+    {
+      title: "Best Innovation Lab",
+      icon: "⚙️",
+      points: ["Coding & Robotics", "STEM Activities", "Creative Problem-Solving"],
+      borderColor: "border-[#3B7A77]",
+      hoverBorder: "hover:border-[#0F1A2E]",
+      hoverBg:"hover:bg-navy"
+    },
+    {
+      title: "Best Leaders Circle",
+      icon: "📢",
+      points: ["Public Speaking", "Communication Skills", "Teamwork"],
+      borderColor: "border-[#5A4B7C]",
+      hoverBorder: "hover:border-[#C9AC5B]",
+      hoverBg:"hover:bg-navy"
+    },
+    {
+      title: "Best Holiday Academy",
+      icon: "🗓️",
+      points: ["Holiday Camps", "Creative Projects", "Student Exhibitions"],
+      borderColor: "border-[#C9AC5B]",
+      hoverBorder: "hover:border-[#0F1A2E]",
+      hoverBg:"hover:bg-navy"
+    }
+  ];
+
+  return (
+    <section className="bg-gold/35 text-white pt-8 pb-12 px-6 lg:px-12 min-h-[calc(100vh-5rem)] flex flex-col items-center">
+      <div className="max-w-[92rem] mx-auto w-full text-center space-y-6">
+        {/* Main Headline */}
+        <h1 className="text-2xl sm:text-3xl lg:text-5xl font-sans font-extrabold text-navy tracking-tight leading-tight">
+          Rooted in Learning. Rising to Lead.
+        </h1>
+        
+        <h2 className="text-lg sm:text-xl lg:text-3xl font-serif font-semibold text-[#8B6914]">
+          More Than Tuition. A Foundation for Life.
+        </h2>
+
+        {/* Description Paragraph */}
+        <p className="text-sm sm:text-base lg:text-lg text-[#4A5568] max-w-2xl mx-auto font-medium leading-relaxed">
+          ThinkRoot helps students discover their potential.
+        </p>
+
+       {/* Brand Philosophy Section */}
+        <div className="pt-8 space-y-3 max-w-3xl mx-auto text-center">
+          <span className="text-xl font-bold text-[#8B6914] tracking-widest uppercase block">
+            OUR BRAND PHILOSOPHY
+          </span>
+          <h3 className="text-2xl sm:text-3xl font-serif font-bold text-navy">
+            Strong Roots. Thoughtful Minds. Brighter Futures.
+          </h3>
+          <p className="text-xs sm:text-base text-[#4A5568] leading-relaxed">
+            ThinkRoot is an intentional academy dedicated to nurturing students through balanced cognitive development and creative learning. Our approach fosters holistic growth and empowers lifelong leadership.
+          </p>
+        </div>
+        {/* Vision & Mission Cards Section */}
+<div className="pt-8 w-full max-w-5xl mx-auto">
+  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 text-left">
+    
+    {/* Vision Card */}
+    <div className="bg-[#0F1A2E] text-white p-6 sm:p-8 rounded-3xl border-2 border-[#C9AC5B] shadow-md hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group">
+      <div className="space-y-3">
+        <div className="flex items-center space-x-3">
+          <div className="w-10 h-10 rounded-xl bg-[#1E2A4A] flex items-center justify-center text-xl shadow-inner group-hover:bg-[#C9AC5B] transition-colors duration-300">
+            👁️
+          </div>
+          <h4 className="text-lg sm:text-xl font-serif font-bold text-[#C9AC5B]">
+            Our Vision
+          </h4>
+        </div>
+        <p className="text-slate-200 text-sm sm:text-base leading-relaxed font-normal">
+          To be a transformative educational academy that empowers young minds with critical thinking, creative problem-solving, and strong ethical leadership for tomorrow's world.
+        </p>
+      </div>
+    </div>
+
+    {/* Mission Card */}
+    <div className="bg-cream text-[#0F1A2E] p-6 sm:p-8 rounded-3xl border-2 border-[#0F1A2E] hover:border-[#C9AC5B] shadow-md hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group">
+      <div className="space-y-3">
+        <div className="flex items-center space-x-3">
+          <div className="w-10 h-10 rounded-xl bg-[#EFE8D8] flex items-center justify-center text-xl shadow-inner group-hover:bg-[#0F1A2E] transition-colors duration-300">
+            🎯
+          </div>
+          <h4 className="text-lg sm:text-xl font-serif font-bold text-[#0F1A2E] group-hover:text-[#8C7033] transition-colors duration-300">
+            Our Mission
+          </h4>
+        </div>
+        <p className="text-[#334155] text-sm sm:text-base leading-relaxed font-normal">
+          To deliver personalized academic tutoring, hands-on STEM innovation, and confidence-building communication skills in an inspiring, student-centered environment.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      </div>
+    </section>
+  );
+}
+import  { useState } from 'react';
+// Import your logo image from assets
+import logo from '../assets/thinkroot-logo.png';
+ // Make sure your file name matches here
+
+
+
+export default function Navbar() {
+ 
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  return (
+    <header className="bg-navy text-white sticky top-0 z-50 shadow-md">
+      <div className="max-w-368 mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        
+        {/* 1. Brand Logo & Name (Far Left - Visible on ALL devices) */}
+        <a href="/" className="flex items-center space-x-3 group">
+          <img 
+            src={logo} 
+            alt="ThinkRoot Logo" 
+            className="h-9 md:h-20 w-auto object-contain" 
+          />
+          <span className="text-xl md:text-2xl font-bold tracking-tight text-white group-hover:text-gold transition-colors">
+            Think<span className="text-gold hover:text-cream" >Root</span>
+          </span>
+        </a>
+
+        {/* 2. Desktop Navigation Links (Hidden on Mobile & Tablet, ONLY visible on Desktop lg: 1024px+) */}
+        <nav className="hidden lg:flex items-center space-x-6 text-sm font-medium whitespace-nowrap">
+          <a href="#" className="text-gold border-b-2 border-gold pb-1 font-semibold">Home</a>
+          <a href="#about" className="text-gray-200 hover:text-gold transition-colors">About Us</a>
+          <a href="#classes" className="text-gray-200 hover:text-gold transition-colors">Classes</a>
+          <a href="#programmes" className="text-gray-200 hover:text-gold transition-colors">Programmes</a>
+          <a href="#resources" className="text-gray-200 hover:text-gold transition-colors">Resources</a>
+          <a href="#contactus" className="text-gray-200 hover:text-gold transition-colors">Contact Us</a>
+        </nav>
+
+        {/* 3. Right Action Area (CTA Button + Tablet/Mobile Hamburger Toggle) */}
+        <div className="flex items-center space-x-3 md:space-x-4">
+          
+          {/* CTA Button: Hidden on phone screens (<640px), VISIBLE on Tablets (sm:block) & Desktop */}
+          <div className="hidden sm:block">
+            <button className="bg-gold text-navy font-semibold px-4 md:px-5 py-2 md:py-2.5 rounded-md text-sm hover:bg-opacity-90 shadow-sm transition-all transform hover:-translate-y-0.5 whitespace-nowrap">
+              Enquire Now
+            </button>
+          </div>
+
+          {/* Hamburger Menu Toggle: VISIBLE on Mobile & Tablet (lg:hidden), Hidden on Desktop */}
+          <button 
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            className="lg:hidden text-gray-200 hover:text-gold focus:outline-none p-2 rounded-md hover:bg-navy-light"
+            aria-label="Toggle Menu"
+          >
+            <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              {isMobileMenuOpen ? (
+                // Close 'X' icon when drawer is open
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                // Hamburger '3 lines' icon when drawer is closed
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
+              )}
+            </svg>
+          </button>
+        </div>
+
+      </div>
+
+      {/* 4. Collapsible Drawer Menu (For Tablet & Mobile Views) */}
+      {/* 4. Enhanced Mobile & Tablet Dropdown Menu Drawer */}
+      {isMobileMenuOpen && (
+        <div className="lg:hidden bg-navy/95 backdrop-blur-md border-t border-gold/20 px-6 py-6 space-y-5 shadow-2xl transition-all duration-300 ease-in-out">
+          <a href="#" className="block text-gold font-semibold py-1.5 text-base tracking-wide border-b border-gray-800/60">
+            Home
+          </a>
+          <a href="#about" className="block text-gray-200 hover:text-gold py-1.5 text-base transition-colors border-b border-gray-800/60">
+            About Us
+          </a>
+          
+          
+           
+             
+
+          <a href= "#classes" className="block text-gray-200 hover:text-gold py-1.5 text-base transition-colors border-b border-gray-800/60">
+           Classes
+          </a>
+          <a href="#programmes" className="block text-gray-200 hover:text-gold py-1.5 text-base transition-colors border-b border-gray-800/60">
+            Programmes
+          </a>
+          <a href="#resources" className="block text-gray-200 hover:text-gold py-1.5 text-base transition-colors border-b border-gray-800/60">
+            Resources
+          </a>
+          <a href="#contactus" className="block text-gray-200 hover:text-gold py-1.5 text-base transition-colors">
+            Contact Us
+          </a>
+          
+          {/* Mobile CTA Button Container */}
+          <div className="pt-3 sm:hidden">
+            <button className="w-full bg-gold text-navy font-bold px-5 py-3 rounded-xl hover:bg-opacity-90 shadow-lg text-center transition-all">
+              Enquire Now
+            </button>
+          </div>
+        </div>
+      )}
+
+    
+    </header>
+  );
+};
