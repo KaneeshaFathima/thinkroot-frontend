@@ -11,8 +11,8 @@ export default function ContactUs() {
     message: ''
   });
 
-  const phoneNumber = '+919876543210'; // Replace with main phone number
-  const officeNumber = '+919XXXXXXXXX'; // Replace with office number later
+  const phoneNumber = '+9174026440420'; // Replace with main phone number
+  const officeNumber = '+918925715330'; // Replace with office number later
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
