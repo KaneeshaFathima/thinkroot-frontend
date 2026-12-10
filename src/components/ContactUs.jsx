@@ -65,7 +65,7 @@ export default function ContactUs() {
                   Founder &amp; Lead Mentor
                 </span>
                 <p className="text-sm sm:text-base font-serif font-bold text-white mt-0.5">
-                  Mohamed Muzammil, B.E.
+                  Mohammed Muzammil, B.E.
                 </p>
                 <p className="text-xs sm:text-sm text-gray-300 font-medium mt-0.5">
                   Experienced IB Certified Teacher

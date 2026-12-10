@@ -25,7 +25,7 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="h-[calc(100vh-4.5rem)] w-full bg-[#F5F0E5] flex flex-col items-center justify-between px-4 sm:px-8 py-3 overflow-hidden">
+    <section className="min-h-[calc(100vh-4.5rem)] w-full bg-[#F5F0E5] flex flex-col items-center justify-between px-4 sm:px-8 py-3 overflow-hidden">
       
       {/* 1. MAIN HERO HEADINGS */}
       <div className="text-center space-y-0.5 max-w-4xl">
