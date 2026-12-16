@@ -1,34 +1,32 @@
-
-
 export default function ProgrammesSection() {
   const programmes = [
     {
-      id: "academic-studio",
-      title: "Academic Studio",
-      subtitle: "Home, In-Person & Online Tuition",
-      description: "ThinkRoot helps students achieve high grades with personalized tutoring (Std 1st - 10th).",
+      id: "academic-programme",
+      title: "Academic Programme",
+      subtitle: "IB, CBSE, ICSE & IGCSE Curriculum",
+      description: "Personalized learning support tailored to IB, CBSE, ICSE, and IGCSE standards with regular feedback.",
       bullets: [
+        "IB, CBSE, ICSE & IGCSE Curriculum Support",
         "Personalized Learning Plans",
-        "Home, In-Person & Online Tuition",
-        "Std 1st - 10th Tutoring",
-        "Exam Prep & Homework Guidance"
+        "Regular Progress & Feedback Sessions",
+        "1-on-1 Focused Mentorship"
       ],
-      icon: "👩‍🏫 📚",
-      tag: "Classroom & 1-on-1"
+      icon: "1-1",
+      tag: "1-on-1 Tutoring"
     },
     {
-      id: "innovation-lab",
-      title: "Innovation Lab",
-      subtitle: "STEM, Coding & Robotics for Kids",
-      description: "Fostering digital fluency through hands-on STEM and coding classes for primary & secondary.",
+      id: "practical-learning",
+      title: "Practical Learning",
+      subtitle: "Real-Time Concept Understanding",
+      description: "Tutors guide students through real-time learning by demonstrating ideas with tangible objects so concepts click naturally.",
       bullets: [
-        "Beginner & Intermediate Coding",
-        "Robotics Assembly & Problem-Solving",
-        "Practical STEM Experiments",
-        "Logic & Analytical Skill Building"
+        "Real-Time Concept Demonstrations",
+        "Hands-On Learning With Physical Objects",
+        "Interactive Step-by-Step Explanations",
+        "Stronger Retention Through Visual & Tactile Practice"
       ],
-      icon: "🤖 💻",
-      tag: "Robotics & STEM"
+      icon: "🧩 🔍",
+      tag: "Real-Time Learning"
     },
     {
       id: "leaders-circle",
@@ -71,6 +69,20 @@ export default function ProgrammesSection() {
       ],
       icon: "💃 🎶",
       tag: "Fitness & Rhythm"
+    },
+    {
+      id: "learning-language",
+      title: "Learning Language",
+      subtitle: "Online Hindi, Tamil & French Classes",
+      description: "Interactive online language sessions in Hindi, Tamil, and French focused on speaking, reading, and everyday fluency.",
+      bullets: [
+        "Online Hindi, Tamil & French Classes",
+        "Speaking, Listening, Reading & Writing Practice",
+        "Structured Vocabulary & Grammar Guidance",
+        "Live Interactive Online Sessions"
+      ],
+      icon: "🗣️ 🌍",
+      tag: "Online Languages"
     }
   ];
 
@@ -95,10 +107,11 @@ export default function ProgrammesSection() {
           <ProgrammeCard item={programmes[2]} />
         </div>
 
-        {/* 3. BOTTOM ROW: 2 CARDS CENTERED */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 max-w-4xl mx-auto w-full">
+        {/* 3. BOTTOM ROW: 3 CARDS */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 w-full">
           <ProgrammeCard item={programmes[3]} />
-          <ProgrammeCard item={programmes[1]}  />
+          <ProgrammeCard item={programmes[1]} />
+          <ProgrammeCard item={programmes[5]} />
         </div>
 
       </div>
@@ -117,7 +130,7 @@ function ProgrammeCard({ item, isFeatured = false }) {
         
         {/* Left Side: Icon Tag */}
         <div className="col-span-4 sm:col-span-3 bg-[#F5F0E5] border border-[#C9AC5B]/40 rounded-lg p-3 flex flex-col items-center justify-center text-center h-full">
-          <span className="text-3xl mb-1 transition-transform duration-300 group-hover:scale-110">
+          <span className="text-2xl sm:text-3xl font-extrabold text-[#101D38] mb-1 transition-transform duration-300 group-hover:scale-110">
             {item.icon}
           </span>
           <span className="text-[11px] sm:text-xs font-bold text-[#101D38] leading-tight">
