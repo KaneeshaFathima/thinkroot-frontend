@@ -3,86 +3,67 @@ export default function ProgrammesSection() {
     {
       id: "academic-programme",
       title: "Academic Programme",
-      subtitle: "IB, CBSE, ICSE & IGCSE Curriculum",
-      description: "Personalized learning support tailored to IB, CBSE, ICSE, and IGCSE standards with regular feedback.",
+      subtitle: "Curriculum Focus",
+      description: "Focused curriculum support for students.",
       bullets: [
-        "IB, CBSE, ICSE & IGCSE Curriculum Support",
-        "Personalized Learning Plans",
-        "Regular Progress & Feedback Sessions",
-        "1-on-1 Focused Mentorship"
+        "IB",
+        "IGCSE",
+        "CBSE"
       ],
-      icon: "1-1",
-      tag: "1-on-1 Tutoring"
+      icon: "👩‍🏫 📚",
+      tag: "1-on-1 Schooling"
     },
     {
       id: "practical-learning",
       title: "Practical Learning",
-      subtitle: "Real-Time Concept Understanding",
-      description: "Tutors guide students through real-time learning by demonstrating ideas with tangible objects so concepts click naturally.",
+      subtitle: "Real-Time Application",
+      description: "Active learning built around real-world use.",
       bullets: [
-        "Real-Time Concept Demonstrations",
-        "Hands-On Learning With Physical Objects",
-        "Interactive Step-by-Step Explanations",
-        "Stronger Retention Through Visual & Tactile Practice"
+        "Practical hands-on learning",
+        "Real-time application",
+        "Applied knowledge"
       ],
       icon: "🧩 🔍",
-      tag: "Real-Time Learning"
-    },
-    {
-      id: "leaders-circle",
-      title: "Leaders Circle",
-      subtitle: "Public Speaking & Character",
-      description: "Building confidence, articulation, and ethical leadership skills through youth workshops.",
-      bullets: [
-        "Public Speaking & Debate Techniques",
-        "Articulation & Persuasion Training",
-        "Teamwork & Collaborative Projects",
-        "Ethics & Leadership Growth"
-      ],
-      icon: "🎙️ 🤝",
-      tag: "Public Speaking & Debate"
-    },
-    {
-      id: "holiday-academy",
-      title: "Holiday Academy",
-      subtitle: "Specialized Workshops & Creativity",
-      description: "Keeping children engaged during school breaks with creative and active group sessions.",
-      bullets: [
-        "School Break Enrichment Programs",
-        "Arts, Crafts & Creativity Sessions",
-        "Wellness & Team Group Activities",
-        "Talent Showcases & Exhibitions"
-      ],
-      icon: "🎨 🏖️",
-      tag: "Camps & Creative Arts"
-    },
-    {
-      id: "zumba-dance",
-      title: "Zumba Dance",
-      subtitle: "Active Fitness & Joyful Movement",
-      description: "Energizing young bodies with fun, high-energy dance routines to promote physical fitness.",
-      bullets: [
-        "High-Energy Kid-Friendly Routines",
-        "Coordination & Balance Training",
-        "Cardiorespiratory & Physical Fitness",
-        "Music Appreciation & Social Interaction"
-      ],
-      icon: "💃 🎶",
-      tag: "Fitness & Rhythm"
+      tag: "Hands-On"
     },
     {
       id: "learning-language",
       title: "Learning Language",
-      subtitle: "Online Hindi, Tamil & French Classes",
-      description: "Interactive online language sessions in Hindi, Tamil, and French focused on speaking, reading, and everyday fluency.",
+      subtitle: "Online Language Sessions",
+      description: "Interactive online language training.",
       bullets: [
-        "Online Hindi, Tamil & French Classes",
-        "Speaking, Listening, Reading & Writing Practice",
-        "Structured Vocabulary & Grammar Guidance",
-        "Live Interactive Online Sessions"
+        "Hindi, Tamil & French (Online)",
+        "Live interactive sessions",
+        "Speaking, reading & writing fluency"
       ],
       icon: "🗣️ 🌍",
       tag: "Online Languages"
+    },
+    {
+      id: "leaders-circle",
+      title: "Leaders Circle",
+      subtitle: "Voice & Leadership",
+      description: "Building confidence and collaborative skills.",
+      bullets: [
+        "Public speaking & debate",
+        "Clear expression & confidence",
+        "Collaborative leadership"
+      ],
+      icon: "🎙️ 🤝",
+      tag: "Leadership"
+    },
+    {
+      id: "zumba-dance",
+      title: "Zumba Dance",
+      subtitle: "Movement & Energy",
+      description: "Dynamic fitness through rhythm and motion.",
+      bullets: [
+        "High-energy movement & rhythm",
+        "Fitness, agility & coordination",
+        "Active group sessions"
+      ],
+      icon: "💃 🎶",
+      tag: "Fitness & Rhythm"
     }
   ];
 
@@ -100,18 +81,17 @@ export default function ProgrammesSection() {
           </h2>
         </div>
 
-        {/* 2. TOP ROW: 3 CARDS */}
+        {/* 2. TOP ROW: 3 CARDS ON DESKTOP, STACKED ON MOBILE */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3 w-full">
           <ProgrammeCard item={programmes[0]} />
-          <ProgrammeCard item={programmes[4]} />
+          <ProgrammeCard item={programmes[1]} />
           <ProgrammeCard item={programmes[2]} />
         </div>
 
-        {/* 3. BOTTOM ROW: 3 CARDS */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 w-full">
+        {/* 3. BOTTOM ROW: 2 CARDS CENTERED ON DESKTOP, STACKED ON MOBILE */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 max-w-4xl mx-auto w-full">
           <ProgrammeCard item={programmes[3]} />
-          <ProgrammeCard item={programmes[1]} />
-          <ProgrammeCard item={programmes[5]} />
+          <ProgrammeCard item={programmes[4]} />
         </div>
 
       </div>
@@ -130,7 +110,7 @@ function ProgrammeCard({ item, isFeatured = false }) {
         
         {/* Left Side: Icon Tag */}
         <div className="col-span-4 sm:col-span-3 bg-[#F5F0E5] border border-[#C9AC5B]/40 rounded-lg p-3 flex flex-col items-center justify-center text-center h-full">
-          <span className="text-2xl sm:text-3xl font-extrabold text-[#101D38] mb-1 transition-transform duration-300 group-hover:scale-110">
+          <span className="text-3xl mb-1 transition-transform duration-300 group-hover:scale-110">
             {item.icon}
           </span>
           <span className="text-[11px] sm:text-xs font-bold text-[#101D38] leading-tight">
