@@ -149,8 +149,8 @@ export default function ContactUs() {
                   <h4 className="text-xs font-extrabold uppercase tracking-wider text-[#C9AC5B]">
                     Email Address (Open in Gmail)
                   </h4>
-                  <p className="text-sm text-white font-semibold mt-0.5 hover:text-[#C9AC5B] transition-colors break-all">
-                    info@thinkroot.com
+                  <p className="text-sm text-white font-semibold mt-0.5 hover:text-[#C9AC5B] transition-colors brea
+                  thinkrooteducation@gmail.com
                   </p>
                 </div>
               </a>
