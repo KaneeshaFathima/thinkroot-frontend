@@ -18,7 +18,7 @@ export default function ContactUs() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const SCRIPT_URL = 'https://script.google.com/macros/s/-1J4HJDzhhGkxcKh9R5DpM23Hi89RXJ1sse02SJWJiSy2omMsMy_tFdrxQ/execAKfycbzc9EZpgX2i';
+ const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzc9EZpgX2i-1J4HJDzhhGkxcKh9R5DpM23Hi89RXJ1sse02SJWJiSy2omMsMy_tFdrxQ/exec';
 
   const handleSubmit = async (e) => {
     e.preventDefault();
