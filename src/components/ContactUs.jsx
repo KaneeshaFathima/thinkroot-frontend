@@ -18,10 +18,26 @@ export default function ContactUs() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const SCRIPT_URL = 'https://script.google.com/macros/s/-1J4HJDzhhGkxcKh9R5DpM23Hi89RXJ1sse02SJWJiSy2omMsMy_tFdrxQ/execAKfycbzc9EZpgX2i';
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log('Contact Form Submitted:', formData);
-    setSubmitted(true);
+
+    try {
+      await fetch(SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          sheetName: 'ContactUs',
+          ...formData
+        })
+      });
+      setSubmitted(true);
+    } catch (error) {
+      console.error('Error submitting form:', error);
+      alert('Something went wrong. Please try again.');
+    }
   };
 
   return (
@@ -137,7 +153,7 @@ export default function ContactUs() {
 
               {/* 3. Email (Redirects to Gmail) */}
               <a
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=info@thinkroot.com"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=thinkrooteducation@gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-start space-x-3.5 bg-white/5 hover:bg-white/10 p-3 rounded-xl transition-all border border-transparent hover:border-[#C9AC5B]/40"
@@ -149,8 +165,8 @@ export default function ContactUs() {
                   <h4 className="text-xs font-extrabold uppercase tracking-wider text-[#C9AC5B]">
                     Email Address (Open in Gmail)
                   </h4>
-                  <p className="text-sm text-white font-semibold mt-0.5 hover:text-[#C9AC5B] transition-colors brea
-                  thinkrooteducation@gmail.com
+                  <p className="text-sm text-white font-semibold mt-0.5 hover:text-[#C9AC5B] transition-colors break-all">
+                    thinkrooteducation@gmail.com
                   </p>
                 </div>
               </a>

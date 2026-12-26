@@ -1,5 +1,5 @@
 // src/components/ParentForm.jsx
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 export default function ParentForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -26,33 +26,36 @@ export default function ParentForm() {
 
   const [loading, setLoading] = useState(false);
 
+ const SCRIPT_URL = 'https://script.google.com/macros/s/-1J4HJDzhhGkxcKh9R5DpM23Hi89RXJ1sse02SJWJiSy2omMsMy_tFdrxQ/execAKfycbzc9EZpgX2i';
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
 
+    const sheetName = formData.selectedClassType === 'Zumba' ? 'ZumbaForm' : 'AcademicForm';
+
     try {
-      const response = await fetch('http://localhost:8080/api/enquiries', {
+      await fetch(SCRIPT_URL, {
         method: 'POST',
+        mode: 'no-cors',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          sheetName,
+          ...formData,
+        }),
       });
 
-      if (response.ok) {
-        setSubmitted(true);
-      } else {
-        // alert('Something went wrong while submitting. Please try again.');
-      }
-    } catch (error) {
-      console.warn('Error submitting form:', error);
-      // alert('Unable to connect to the server. Please make sure the backend is running.');
       setSubmitted(true);
+    } catch (error) {
+      console.error('Error submitting form:', error);
+      alert('Something went wrong while submitting. Please try again.');
     } finally {
       setLoading(false);
     }
   };
-
+   
   return (
     <div className="min-h-screen w-full overflow-x-hidden bg-[#F5F0E5] py-6 px-3 sm:py-10 sm:px-6 lg:px-8 pb-24 sm:pb-10 flex items-center justify-center">
       <div className="max-w-2xl w-full min-w-0 bg-white rounded-2xl shadow-xl border-2 border-[#C9AC5B]/40 p-4 sm:p-10">
